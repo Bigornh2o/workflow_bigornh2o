@@ -180,7 +180,7 @@
   },
   "439": {
     "inputs": {
-      "text": "l4cie, amateur mirror selfie, the reflection filling the frame edge to edge, taken at chest height and framed from the top of her head to her upper thighs, her body slightly left of center. She stands with her back three-quarter to the mirror, her body turned to the right and her round, full glutes pushed out slightly. She looks back over her right shoulder down at the screen with a calm, slightly bored look and closed lips. Her right hand holds a smartphone with a pale pink case up beside her face, a thin silver ring on her finger. Her left arm hangs along her side, her hand resting on the back of her thigh at the skirt hem, silver rings on her fingers. Her long, loose, straight hair falls down her back past her waist. She wears a fitted white ribbed short-sleeve t-shirt. Her full breast shows in profile under the fabric. She also wears a short, tight charcoal grey mini skirt. Behind her is a restroom in glossy black stone tiles with a black wall-hung toilet, chrome grab rails and a recessed white light strip along the ceiling. White lilies in a clear glass vase stand in the right foreground. A black stone vanity counter with a chrome faucet runs along the bottom edge in front. Soft, cool overhead light. Natural iPhone photo, clean and sharp, deep focus, cool neutral tones, deep glossy blacks with bright reflections.",
+      "text": "l4cie, amateur mirror selfie, the reflection filling the frame edge to edge, taken at chest height and framed from the top of her head to her upper thighs, her body slightly left of center. She stands with her back three-quarter to the mirror, her body turned to the right and her round, full glutes pushed out slightly. She looks back over her right shoulder down at the screen with a calm, slightly bored look and closed lips. Her right hand holds a smartphone with a pale pink case up beside her face, a thin silver ring on her finger. Her left arm hangs along her side, her hand resting on the back of her thigh at the skirt hem, silver rings on her fingers. Her long, loose, straight hair falls down her back past her waist. She wears a fitted white ribbed short-sleeve t-shirt. Her full breast shows in profile under the fabric. She also wears a short, tight charcoal grey mini skirt. Behind her is a restroom in glossy black stone tiles with a black wall-hung toilet, chrome grab rails and a recessed white light strip along the ceiling. White lilies in a clear glass vase stand in the right foreground. A black stone vanity counter with a chrome faucet runs along the bottom edge in front. Soft, cool overhead light. Natural smartphone photo, clean and sharp, deep focus, cool neutral tones, deep glossy blacks with bright reflections.",
       "clip": [
         "458",
         1
@@ -188,7 +188,7 @@
     },
     "class_type": "CLIPTextEncode",
     "_meta": {
-      "title": "CLIP Text Encode (Prompt)",
+      "title": "API_PROMPT",
       "cnr_id": "comfy-core",
       "ver": "0.28.2"
     }
@@ -296,14 +296,14 @@
     },
     "class_type": "Seed (rgthree)",
     "_meta": {
-      "title": "Seed (rgthree)",
+      "title": "API_SEED",
       "cnr_id": "rgthree-comfy",
       "ver": "8ff50e4521881eca1fe26aec9615fc9362474931"
     }
   },
   "476": {
     "inputs": {
-      "megapixel": "2.1",
+      "megapixel": "2.4",
       "aspect_ratio": "9:16 (Slim Vertical)",
       "divisible_by": 8,
       "max_long_side": 2048,

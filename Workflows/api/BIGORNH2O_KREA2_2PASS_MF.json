@@ -1,0 +1,319 @@
+{
+  "422": {
+    "inputs": {
+      "resize_to_input": "false",
+      "width": [
+        "476",
+        0
+      ],
+      "height": [
+        "476",
+        1
+      ],
+      "mask_channel": "red",
+      "invert_mask": false,
+      "latent_type": "16_channels",
+      "interpolation": "lanczos",
+      "method": "fill / crop",
+      "vae": [
+        "429",
+        0
+      ]
+    },
+    "class_type": "VAEEncodeAdvanced",
+    "_meta": {
+      "title": "VAEEncodeAdvanced",
+      "cnr_id": "RES4LYF",
+      "ver": "419de2d7c78f415dde9aa352a7231820ebfc17a4"
+    }
+  },
+  "424": {
+    "inputs": {
+      "tile_size": 512,
+      "overlap": 64,
+      "temporal_size": 4096,
+      "temporal_overlap": 64,
+      "samples": [
+        "427",
+        1
+      ],
+      "vae": [
+        "429",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeTiled",
+    "_meta": {
+      "title": "VAE Decode (Tiled)",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "426": {
+    "inputs": {
+      "eta": 0.5,
+      "sampler_name": "linear/euler",
+      "scheduler": "beta",
+      "steps": 15,
+      "steps_to_run": 12,
+      "denoise": 1.0,
+      "cfg": 1.0,
+      "seed": [
+        "474",
+        0
+      ],
+      "sampler_mode": "standard",
+      "bongmath": true,
+      "model": [
+        "459",
+        0
+      ],
+      "positive": [
+        "439",
+        0
+      ],
+      "negative": [
+        "463",
+        0
+      ],
+      "latent_image": [
+        "422",
+        3
+      ]
+    },
+    "class_type": "ClownsharKSampler_Beta",
+    "_meta": {
+      "title": "ClownsharKSampler",
+      "cnr_id": "RES4LYF",
+      "ver": "419de2d7c78f415dde9aa352a7231820ebfc17a4"
+    }
+  },
+  "427": {
+    "inputs": {
+      "eta": 0.5,
+      "sampler_name": "exponential/res_4s_munthe-kaas",
+      "scheduler": "kl_optimal",
+      "steps": 15,
+      "steps_to_run": 2,
+      "denoise": 0.27,
+      "cfg": 1.0,
+      "seed": [
+        "474",
+        0
+      ],
+      "sampler_mode": "standard",
+      "bongmath": true,
+      "model": [
+        "459",
+        0
+      ],
+      "positive": [
+        "439",
+        0
+      ],
+      "negative": [
+        "428",
+        0
+      ],
+      "latent_image": [
+        "426",
+        1
+      ]
+    },
+    "class_type": "ClownsharKSampler_Beta",
+    "_meta": {
+      "title": "ClownsharKSampler",
+      "cnr_id": "RES4LYF",
+      "ver": "419de2d7c78f415dde9aa352a7231820ebfc17a4"
+    }
+  },
+  "428": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "458",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.73"
+    }
+  },
+  "429": {
+    "inputs": {
+      "vae_name": "wan_2.1_vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE",
+      "cnr_id": "comfy-core",
+      "ver": "0.27.0"
+    }
+  },
+  "430": {
+    "inputs": {
+      "unet_name": "krea2_turbo_nvfp4.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.73"
+    }
+  },
+  "431": {
+    "inputs": {
+      "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+      "type": "krea2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.73"
+    }
+  },
+  "439": {
+    "inputs": {
+      "text": "l4cie, a badly framed amateur smartphone photo taken at night from a high angle, standing beside her bed and looking down at her, the whole image tilted about fifteen degrees, framed from her head to her knees. She lies fully nude on her back across rumpled black satin sheets, her body running diagonally across the frame. Her legs are pressed together and slightly bent, one knee crossed over the other, closed tight. Her full, heavy natural breasts rest bare with natural weight, softened by gravity and settling slightly toward her sides. Her right arm lies relaxed above her head on the sheet. Her left hand rests flat low on her stomach. She turns her face toward the lens with heavy-lidded eyes and lips pushed into a soft pout. Her long, loose hair spreads in a dark fan across the black satin. Behind the bed, a floor-to-ceiling window shows a city skyline at night full of scattered lights. A warm bedside lamp glows on a dark nightstand on the right, next to a sheer white curtain. Dim, warm ambient light falls evenly across her body, her face in soft shade. Amateur night phone snap with visible grain, underexposed, deep focus, smeared low-light detail and warm muted tones.",
+      "clip": [
+        "458",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.28.2"
+    }
+  },
+  "458": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": false,
+        "lora": "RealisticSnapshotKrea2.safetensors",
+        "strength": 1
+      },
+      "lora_2": {
+        "on": false,
+        "lora": "WeightSlider-KREA2_v2.safetensors",
+        "strength": 0.25
+      },
+      "lora_3": {
+        "on": true,
+        "lora": "lenovo_krea2.safetensors",
+        "strength": 0.5
+      },
+      "lora_4": {
+        "on": true,
+        "lora": "snofs_krea_v1_5.safetensors",
+        "strength": 0.5
+      },
+      "lora_5": {
+        "on": false,
+        "lora": "krea2_turbo_lora_rank_64_bf16.safetensors",
+        "strength": 0.6
+      },
+      "\u2795 Add Lora": "",
+      "model": [
+        "430",
+        0
+      ],
+      "clip": [
+        "431",
+        0
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)",
+      "cnr_id": "rgthree-comfy",
+      "ver": "8ff50e4521881eca1fe26aec9615fc9362474931"
+    }
+  },
+  "459": {
+    "inputs": {
+      "lora_name": "l4cie_Lora_000002250.safetensors",
+      "strength_model": 1.0,
+      "model": [
+        "458",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "LOAD CHARACTER LORA",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.4"
+    }
+  },
+  "463": {
+    "inputs": {
+      "conditioning": [
+        "428",
+        0
+      ]
+    },
+    "class_type": "ConditioningZeroOut",
+    "_meta": {
+      "title": "Conditioning Zero Out",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.4"
+    }
+  },
+  "472": {
+    "inputs": {
+      "filename_prefix": "IMG",
+      "format": "png",
+      "camera_make": "Apple",
+      "camera_model": "iPhone 16 Pro Max",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "images": [
+        "424",
+        0
+      ]
+    },
+    "class_type": "SaveImageWithFakeEXIF",
+    "_meta": {
+      "title": "API_SAVE",
+      "aux_id": "Bigornh2o/ComfyUI-FakeEXIF",
+      "ver": "b343f0ac6163265696b93d7efe39c1750087abb2"
+    }
+  },
+  "474": {
+    "inputs": {
+      "seed": 115442877703817
+    },
+    "class_type": "Seed (rgthree)",
+    "_meta": {
+      "title": "Seed (rgthree)",
+      "cnr_id": "rgthree-comfy",
+      "ver": "8ff50e4521881eca1fe26aec9615fc9362474931"
+    }
+  },
+  "476": {
+    "inputs": {
+      "megapixel": "2.1",
+      "aspect_ratio": "9:16 (Slim Vertical)",
+      "divisible_by": 8,
+      "max_long_side": 2048,
+      "smart_cap_enable": false
+    },
+    "class_type": "SmartFluxResolution",
+    "_meta": {
+      "title": "Smart Flux Resolution",
+      "aux_id": "Bigornh2o/ComfyUI-Bigornh2oSmartResolution",
+      "ver": "e351a6c8a025e6a16ba5b03d173b49d84564ccef"
+    }
+  }
+}

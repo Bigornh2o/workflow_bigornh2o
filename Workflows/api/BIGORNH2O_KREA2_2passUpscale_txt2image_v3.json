@@ -190,12 +190,12 @@
           {
             "name": "A",
             "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_vpfoc_00059_.png&type=temp&subfolder=&rand=0.8801595014110001"
+            "url": "/api/view?filename=rgthree.compare._temp_ogsos_00001_.png&type=temp&subfolder=&rand=0.6970393736759947"
           },
           {
             "name": "B",
             "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_vpfoc_00060_.png&type=temp&subfolder=&rand=0.2078610636098921"
+            "url": "/api/view?filename=rgthree.compare._temp_ogsos_00002_.png&type=temp&subfolder=&rand=0.6000678441412811"
           }
         ]
       },
@@ -387,7 +387,7 @@
   "50": {
     "inputs": {
       "megapixel": "2.0",
-      "aspect_ratio": "3:4 (Golden Ratio)",
+      "aspect_ratio": "9:16 (Slim Vertical)",
       "divisible_by": 8,
       "max_long_side": 2048,
       "smart_cap_enable": false
@@ -446,7 +446,7 @@
   },
   "53": {
     "inputs": {
-      "seed": 639917749168833
+      "seed": 674600512189892
     },
     "class_type": "Seed (rgthree)",
     "_meta": {
@@ -522,7 +522,7 @@
   "57": {
     "inputs": {
       "prepend_text": "",
-      "multiline_text": "l4cie, badly framed, crooked amateur selfie in a steep high-angle style, the whole image tilted so her body runs diagonally from the upper right to the lower left corner. Her right arm stretches up and out to the side, holding the camera far above her and pointing it steeply down. Her right shoulder sits close to the lens, large and cut by the right edge. Her face is pushed against the right edge, cut so only her lips and chin show. She stands on light oak herringbone parquet, framed from her chin down to her feet, foreshortened from above with a strong wide-angle effect. She wears an open burgundy bomber jacket with ribbed cuffs and hem, slipping off her left shoulder. Under it she wears a white ribbed tank top with wide, deep armholes and a low scooped neckline. Her full, natural breasts sit with natural weight, overflowing at the neckline and the armhole into a deep cleavage. She also wears loose low-rise light-wash baggy jeans sitting low on her hips, showing her flat stomach. A small brown monogram canvas pouch hangs on a thin gold chain across her body at her hip. She wears chestnut suede slipper boots. Her left hand makes a peace sign beside her face, a fine gold chain bracelet on her wrist. Her long, loose hair falls forward over her right shoulder and chest. Around her are a white desk, a cream boucl\u00e9 chair on a chrome base, and the corner of a white door at the lower right edge. Soft, flat indoor light. Amateur phone snap, slightly dark and underexposed, with muted cool grey tones, soft contrast and light grain.",
+      "multiline_text": "l4cie, badly framed, crooked amateur front-camera selfie, taken from directly above at arm's length while she lies on her back on her bed, the whole image tilted about twenty-five degrees so her body runs diagonally across the frame. Her face is pushed toward the upper left corner, the top of her head cut off by the frame edge. The frame ends at her hips, part of her left shoulder cut by the side edge, with slight wide-angle distortion up close. She is topless, wearing only a tiny burgundy string thong, its thin straps sitting high on her hips. Her full, heavy natural breasts rest with natural weight, softened by gravity and settling slightly toward her sides as she lies back. Her right arm reaches out of frame toward the lens, holding the camera. Her left arm rests bent above her head on the pillow. She looks straight into the lens with playful, half-lidded eyes and sticks her tongue all the way out, long and flat over her lower lip, her mouth wide open. Her long, loose hair spreads messily over a white pillow and the rumpled white waffle-knit duvet. Dim, cool ambient light from out of frame falls evenly over her body, her face in soft shade. Amateur night phone snap with visible grain, slightly underexposed, slight motion blur from a shaky hand, deep focus with the sheets sharp, flat grey tones and light jpeg compression.",
       "append_text": "",
       "start_index": 0,
       "max_rows": 1000
@@ -589,12 +589,12 @@
           {
             "name": "A",
             "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_csbea_00055_.png&type=temp&subfolder=&rand=0.430026527357495"
+            "url": "/api/view?filename=rgthree.compare._temp_rdfkq_00001_.png&type=temp&subfolder=&rand=0.3813920934742999"
           },
           {
             "name": "B",
             "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_csbea_00056_.png&type=temp&subfolder=&rand=0.18753373097831216"
+            "url": "/api/view?filename=rgthree.compare._temp_rdfkq_00002_.png&type=temp&subfolder=&rand=0.4933072549184344"
           }
         ]
       },

@@ -245,7 +245,7 @@
       },
       "\u2795 Add Lora": "",
       "model": [
-        "46",
+        "9",
         0
       ]
     },
@@ -261,7 +261,7 @@
       "lora_name": "l4cie_Lora_000002250.safetensors",
       "strength_model": 1.0,
       "model": [
-        "9",
+        "45",
         0
       ]
     },
@@ -288,7 +288,7 @@
       "sampler_mode": "standard",
       "bongmath": true,
       "model": [
-        "45",
+        "46",
         0
       ],
       "positive": [
@@ -355,7 +355,7 @@
   "50": {
     "inputs": {
       "megapixel": "2.0",
-      "aspect_ratio": "3:4 (Golden Ratio)",
+      "aspect_ratio": "9:16 (Slim Vertical)",
       "divisible_by": 8,
       "max_long_side": 2048,
       "smart_cap_enable": false
@@ -394,7 +394,7 @@
   },
   "53": {
     "inputs": {
-      "seed": 905573857804604
+      "seed": 503552609751456
     },
     "class_type": "Seed (rgthree)",
     "_meta": {
@@ -470,7 +470,7 @@
   "57": {
     "inputs": {
       "prepend_text": "",
-      "multiline_text": "l4cie, Indoor daytime photograph of a young woman with long loose blonde hair, leaning close to the camera in her bedroom, the camera resting on her desk at chest height at a slightly low angle, framed from the top of her head to the bottom of her chest. She has a slim upper body and full breasts. OiledSkin. She wears a tight white ribbed cotton long-sleeve crop top with a crew neckline and a thin gold necklace. She leans forward with both hands out of frame on the desk as she looks straight into the lens with a small smirk at one corner of her mouth. A beige linen curtain and the corner of a bed with beige sheets in the background. Soft white winter daylight from a window on the left, realistic skin texture, still frame from an amateur phone video with slight grain and imperfect exposure, deep focus with an ultra-sharp background.",
+      "multiline_text": "l4cie, Indoor evening mirror selfie of a young woman with long damp blonde hair, standing in her bathroom. She has a slim upper body and full breasts. She wears only a white bath towel wrapped low around her chest, slipping slightly at the top, and short pale pink nails. She holds a smartphone with a pale pink case at chest height, her face visible beside it, while her other hand loosely holds the tucked knot of the towel, her chin slightly lowered as she looks at her reflection with heavy-lidded eyes and lips softly parted. Evening with a plain white tiled wall filling the whole space behind her and a white towel hanging on a hook in the background. Warm vanity light from above on the left, candid phone photo style, sharp background.",
       "append_text": "",
       "start_index": 0,
       "max_rows": 1000
@@ -576,7 +576,7 @@
         0
       ],
       "model": [
-        "45",
+        "46",
         0
       ],
       "clip": [
@@ -748,7 +748,7 @@
     },
     "class_type": "FaceDetailer",
     "_meta": {
-      "title": "\u26a1Face Detailer\u26a1",
+      "title": "Face Detailer",
       "cnr_id": "comfyui_fearnworksnodes",
       "ver": "0.1.2"
     }

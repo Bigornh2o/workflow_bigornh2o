@@ -140,7 +140,7 @@
       "sage_attention": "auto",
       "allow_compile": false,
       "model": [
-        "69",
+        "376",
         0
       ]
     },
@@ -259,7 +259,7 @@
   "46": {
     "inputs": {
       "lora_name": "l4cie_Lora_000002250.safetensors",
-      "strength_model": 1.0,
+      "strength_model": 0.8,
       "model": [
         "45",
         0
@@ -288,7 +288,7 @@
       "sampler_mode": "standard",
       "bongmath": true,
       "model": [
-        "46",
+        "375",
         0
       ],
       "positive": [
@@ -317,9 +317,9 @@
       "eta": 0.5,
       "sampler_name": "exponential/ddim",
       "scheduler": "beta57",
-      "steps": 8,
-      "steps_to_run": 4,
-      "denoise": 0.17,
+      "steps": 5,
+      "steps_to_run": 3,
+      "denoise": 0.22,
       "cfg": 1.0,
       "seed": [
         "54",
@@ -355,7 +355,7 @@
   "50": {
     "inputs": {
       "megapixel": "2.0",
-      "aspect_ratio": "9:16 (Slim Vertical)",
+      "aspect_ratio": "3:4 (Golden Ratio)",
       "divisible_by": 8,
       "max_long_side": 2048,
       "smart_cap_enable": false
@@ -394,7 +394,7 @@
   },
   "53": {
     "inputs": {
-      "seed": 503552609751456
+      "seed": 978235412657950
     },
     "class_type": "Seed (rgthree)",
     "_meta": {
@@ -437,10 +437,6 @@
       "latent_image": [
         "49",
         0
-      ],
-      "options_group.options0": [
-        "56",
-        0
       ]
     },
     "class_type": "ClownsharkChainsampler_Beta",
@@ -450,27 +446,10 @@
       "ver": "56e44755d866c87ff9cb4b6608c8e42155db6ecc"
     }
   },
-  "56": {
-    "inputs": {
-      "s_noise": 0.99,
-      "s_noise_substep": 1.0,
-      "noise_anchor_sde": 1.0,
-      "lying": 0.95,
-      "lying_inv": 1.0,
-      "lying_start_step": 0,
-      "lying_inv_start_step": 1
-    },
-    "class_type": "ClownOptions_SigmaScaling_Beta",
-    "_meta": {
-      "title": "ClownOptions Sigma Scaling",
-      "cnr_id": "RES4LYF",
-      "ver": "56e44755d866c87ff9cb4b6608c8e42155db6ecc"
-    }
-  },
   "57": {
     "inputs": {
       "prepend_text": "",
-      "multiline_text": "l4cie, Indoor evening mirror selfie of a young woman with long damp blonde hair, standing in her bathroom. She has a slim upper body and full breasts. She wears only a white bath towel wrapped low around her chest, slipping slightly at the top, and short pale pink nails. She holds a smartphone with a pale pink case at chest height, her face visible beside it, while her other hand loosely holds the tucked knot of the towel, her chin slightly lowered as she looks at her reflection with heavy-lidded eyes and lips softly parted. Evening with a plain white tiled wall filling the whole space behind her and a white towel hanging on a hook in the background. Warm vanity light from above on the left, candid phone photo style, sharp background.",
+      "multiline_text": "l4cie, Indoor mirror selfie of a young woman with long loose blonde hair falling over both shoulders, standing in front of white closet doors, the camera at chest height, framed from the top of her head to her upper thighs. She has a slim upper body, large, full, round breasts pushed up and pressed together by the tight neckline into a deep cleavage, a narrow waist and wide hips. OiledSkin. She wears a fitted black sleeveless bodysuit with a sweetheart neckline, a dark brown pleated faux-leather mini skirt worn low on the hips, a plain brown leather belt running neatly all the way around the waistband of the skirt and fastened with one simple silver buckle centered at the front, a black cord choker with a small gold heart pendant, and short pale pink nails. She holds a smartphone with a pale pink case in her left hand at chest height on the right side of the frame, her face fully visible above it, her other arm hanging relaxed at her side with her hand slightly out at the bottom left, her head tilted slightly and her chin lowered, as she looks down at the screen with lowered eyelids and her full lips pushed forward in a kissy pout. Plain white closet doors with a vertical gap and a small hinge in the background. Soft even indoor light from the front, candid phone photo style, sharp background.",
       "append_text": "",
       "start_index": 0,
       "max_rows": 1000
@@ -500,8 +479,8 @@
   },
   "69": {
     "inputs": {
-      "lora_name": "l4cie_Lora_000002250.safetensors",
-      "strength_model": 1.0,
+      "lora_name": "l4cie_Lora.safetensors",
+      "strength_model": 0.8,
       "model": [
         "9",
         0
@@ -545,22 +524,22 @@
     "inputs": {
       "guide_size": 1024.0,
       "guide_size_for": true,
-      "max_size": 1024.0,
+      "max_size": 2048.0,
       "seed": 10,
       "steps": 4,
       "cfg": 1.0,
       "sampler_name": "euler",
       "scheduler": "simple",
       "denoise": 0.25,
-      "feather": 5,
+      "feather": 8,
       "noise_mask": true,
       "force_inpaint": true,
-      "bbox_threshold": 0.8,
+      "bbox_threshold": 0.26,
       "bbox_dilation": 10,
       "bbox_crop_factor": 3.0,
       "sam_detection_hint": "center-1",
       "sam_dilation": 0,
-      "sam_threshold": 0.93,
+      "sam_threshold": 0.95,
       "sam_bbox_expansion": 0,
       "sam_mask_hint_threshold": 0.7,
       "sam_mask_hint_use_negative": "False",
@@ -576,7 +555,7 @@
         0
       ],
       "model": [
-        "46",
+        "375",
         0
       ],
       "clip": [
@@ -689,12 +668,12 @@
       "guide_size_for": true,
       "max_size": 1024.0,
       "seed": 10,
-      "steps": 4,
+      "steps": 3,
       "cfg": 1.0,
       "sampler_name": "euler",
       "scheduler": "simple",
-      "denoise": 0.25,
-      "feather": 5,
+      "denoise": 0.2,
+      "feather": 8,
       "noise_mask": true,
       "force_inpaint": true,
       "bbox_threshold": 0.5,
@@ -718,7 +697,7 @@
         0
       ],
       "model": [
-        "69",
+        "376",
         0
       ],
       "clip": [
@@ -789,6 +768,38 @@
     "class_type": "PreviewImage",
     "_meta": {
       "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.4"
+    }
+  },
+  "375": {
+    "inputs": {
+      "shift": 3.0,
+      "sampling": "flow",
+      "model": [
+        "46",
+        0
+      ]
+    },
+    "class_type": "ModelSamplingAuraFlow",
+    "_meta": {
+      "title": "ModelSamplingAuraFlow",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.4"
+    }
+  },
+  "376": {
+    "inputs": {
+      "shift": 3.0,
+      "sampling": "flow",
+      "model": [
+        "69",
+        0
+      ]
+    },
+    "class_type": "ModelSamplingAuraFlow",
+    "_meta": {
+      "title": "ModelSamplingAuraFlow",
       "cnr_id": "comfy-core",
       "ver": "0.45.4"
     }

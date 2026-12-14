@@ -259,7 +259,7 @@
   "46": {
     "inputs": {
       "lora_name": "l4cie_Lora_000002250.safetensors",
-      "strength_model": 0.8,
+      "strength_model": 1.0,
       "model": [
         "45",
         0
@@ -319,7 +319,7 @@
       "scheduler": "beta57",
       "steps": 5,
       "steps_to_run": 3,
-      "denoise": 0.22,
+      "denoise": 0.25,
       "cfg": 1.0,
       "seed": [
         "54",
@@ -355,7 +355,7 @@
   "50": {
     "inputs": {
       "megapixel": "2.0",
-      "aspect_ratio": "3:4 (Golden Ratio)",
+      "aspect_ratio": "9:16 (Slim Vertical)",
       "divisible_by": 8,
       "max_long_side": 2048,
       "smart_cap_enable": false
@@ -449,7 +449,7 @@
   "57": {
     "inputs": {
       "prepend_text": "",
-      "multiline_text": "l4cie, Indoor mirror selfie of a young woman with long loose blonde hair falling over both shoulders, standing in front of white closet doors, the camera at chest height, framed from the top of her head to her upper thighs. She has a slim upper body, large, full, round breasts pushed up and pressed together by the tight neckline into a deep cleavage, a narrow waist and wide hips. OiledSkin. She wears a fitted black sleeveless bodysuit with a sweetheart neckline, a dark brown pleated faux-leather mini skirt worn low on the hips, a plain brown leather belt running neatly all the way around the waistband of the skirt and fastened with one simple silver buckle centered at the front, a black cord choker with a small gold heart pendant, and short pale pink nails. She holds a smartphone with a pale pink case in her left hand at chest height on the right side of the frame, her face fully visible above it, her other arm hanging relaxed at her side with her hand slightly out at the bottom left, her head tilted slightly and her chin lowered, as she looks down at the screen with lowered eyelids and her full lips pushed forward in a kissy pout. Plain white closet doors with a vertical gap and a small hinge in the background. Soft even indoor light from the front, candid phone photo style, sharp background.",
+      "multiline_text": "l4cie, Indoor extreme close-up front-camera selfie of a young woman with long loose hair falling across her forehead and spread over the pillow, lying on her side in bed with her cheek resting on a white pillow, taken at arm's length very close to her face from slightly above and to the side, the frame rotated about 90 degrees so her face appears sideways across the image, her face filling almost the entire frame with the top of her head and her chin cut off by the edges. She has a bare rounded shoulder rising into the right edge of the frame. OiledSkin. She wears a black string top, its thin black string strap running over her shoulder and around her neck. Her head rests sideways on the pillow, her face turned toward the lens, one eye wide open and looking straight into the lens, the other eye closed in a playful wink without scrunching her nose, with a big wide grin showing her upper teeth, cheeks raised and lips glossy. A plain white ceiling with a thin moulding line and the corner of a white pillow in the background. Dim flat indoor light with soft greyish tones, low-quality amateur front-camera phone snapshot with slight softness, visible grain, low contrast and muted colors, sharp background.",
       "append_text": "",
       "start_index": 0,
       "max_rows": 1000
@@ -667,10 +667,10 @@
       "guide_size": 1024.0,
       "guide_size_for": true,
       "max_size": 1024.0,
-      "seed": 10,
+      "seed": 11,
       "steps": 3,
       "cfg": 1.0,
-      "sampler_name": "euler",
+      "sampler_name": "er_sde",
       "scheduler": "simple",
       "denoise": 0.2,
       "feather": 8,

@@ -183,38 +183,6 @@
       "ver": "0.25.0"
     }
   },
-  "32": {
-    "inputs": {
-      "rgthree_comparer": {
-        "images": [
-          {
-            "name": "A",
-            "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_jzcit_00001_.png&type=temp&subfolder=&rand=0.3004256730653373"
-          },
-          {
-            "name": "B",
-            "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_jzcit_00002_.png&type=temp&subfolder=&rand=0.010625752865583538"
-          }
-        ]
-      },
-      "image_a": [
-        "4",
-        0
-      ],
-      "image_b": [
-        "20",
-        0
-      ]
-    },
-    "class_type": "Image Comparer (rgthree)",
-    "_meta": {
-      "title": "Image Comparer (rgthree)",
-      "cnr_id": "rgthree-comfy",
-      "ver": "8ff50e4521881eca1fe26aec9615fc9362474931"
-    }
-  },
   "33": {
     "inputs": {
       "upscale_method": "lanczos",
@@ -256,18 +224,18 @@
         "strength": 1
       },
       "lora_2": {
-        "on": true,
+        "on": false,
         "lora": "WeightSlider-KREA2_v2.safetensors",
         "strength": 0.25
       },
       "lora_3": {
         "on": true,
         "lora": "realism_engine_krea2_v3.1.safetensors",
-        "strength": 0.5
+        "strength": 0.6
       },
       "lora_4": {
         "on": true,
-        "lora": "snofs_krea_v1_5.safetensors",
+        "lora": "snofs_krea_v1_6.safetensors",
         "strength": 0.6
       },
       "lora_5": {
@@ -290,7 +258,7 @@
   },
   "46": {
     "inputs": {
-      "lora_name": "l4cie_Lora.safetensors",
+      "lora_name": "l4cie_Lora_000002250.safetensors",
       "strength_model": 1.0,
       "model": [
         "45",
@@ -320,7 +288,7 @@
       "sampler_mode": "standard",
       "bongmath": true,
       "model": [
-        "46",
+        "386",
         0
       ],
       "positive": [
@@ -338,7 +306,7 @@
     },
     "class_type": "ClownsharKSampler_Beta",
     "_meta": {
-      "title": "\u26a1ClownsharKSampler\u26a1",
+      "title": "ClownsharKSampler",
       "cnr_id": "RES4LYF",
       "aux_id": "ClownsharkBatwing/RES4LYF",
       "ver": "419de2d7c78f415dde9aa352a7231820ebfc17a4"
@@ -351,7 +319,7 @@
       "scheduler": "beta57",
       "steps": 8,
       "steps_to_run": 4,
-      "denoise": 0.2,
+      "denoise": 0.17,
       "cfg": 1.0,
       "seed": [
         "54",
@@ -387,7 +355,7 @@
   "50": {
     "inputs": {
       "megapixel": "2.0",
-      "aspect_ratio": "9:16 (Slim Vertical)",
+      "aspect_ratio": "3:4 (Golden Ratio)",
       "divisible_by": 8,
       "max_long_side": 2048,
       "smart_cap_enable": false
@@ -424,29 +392,9 @@
       "ver": "419de2d7c78f415dde9aa352a7231820ebfc17a4"
     }
   },
-  "52": {
-    "inputs": {
-      "filename_prefix": "IMG",
-      "format": "png",
-      "camera_make": "Apple",
-      "camera_model": "iPhone 16 Pro Max",
-      "latitude": 48.8566,
-      "longitude": 2.3522,
-      "images": [
-        "20",
-        0
-      ]
-    },
-    "class_type": "SaveImageWithFakeEXIF",
-    "_meta": {
-      "title": "API_SAVE",
-      "aux_id": "Bigornh2o/ComfyUI-FakeEXIF",
-      "ver": "b343f0ac6163265696b93d7efe39c1750087abb2"
-    }
-  },
   "53": {
     "inputs": {
-      "seed": 674600512189892
+      "seed": 101415906859782
     },
     "class_type": "Seed (rgthree)",
     "_meta": {
@@ -522,7 +470,7 @@
   "57": {
     "inputs": {
       "prepend_text": "",
-      "multiline_text": "l4cie, badly framed, crooked amateur front-camera selfie, taken from directly above at arm's length while she lies on her back on her bed, the whole image tilted about twenty-five degrees so her body runs diagonally across the frame. Her face is pushed toward the upper left corner, the top of her head cut off by the frame edge. The frame ends at her hips, part of her left shoulder cut by the side edge, with slight wide-angle distortion up close. She is topless, wearing only a tiny burgundy string thong, its thin straps sitting high on her hips. Her full, heavy natural breasts rest with natural weight, softened by gravity and settling slightly toward her sides as she lies back. Her right arm reaches out of frame toward the lens, holding the camera. Her left arm rests bent above her head on the pillow. She looks straight into the lens with playful, half-lidded eyes and sticks her tongue all the way out, long and flat over her lower lip, her mouth wide open. Her long, loose hair spreads messily over a white pillow and the rumpled white waffle-knit duvet. Dim, cool ambient light from out of frame falls evenly over her body, her face in soft shade. Amateur night phone snap with visible grain, slightly underexposed, slight motion blur from a shaky hand, deep focus with the sheets sharp, flat grey tones and light jpeg compression.",
+      "multiline_text": "l4cie, a casual mirror selfie taken with a smartphone at very close range, the camera at about the height of her chin, pointing almost level toward her face. Vertical 3:4 framing, very tight: her head and shoulders fill the whole image, her face slightly right of center, the top of her hair close to the upper edge, the bottom edge cutting across the upper part of her bust, her raised elbow out of frame on the left, the smartphone partly cut by the right edge. She is an adult woman with her body facing the camera, turned slightly toward the right side of the image. Her arm on the left side of the image is raised, the forearm coming in horizontally from the left edge at the height of her eyes, the hand buried in her hair at the back of her head, lifting and gathering it. At the right edge, a smartphone with a pale pink case held upright at the height of her mouth and neck, three fingers wrapped around it, with short rounded nails in milky off-white polish. Her head is tilted so that the top of her head leans toward the left and her chin points toward the lower right, her face turned in a slight three-quarter view to the right, her eyes half lowered, looking down and to the right toward the screen of the smartphone, away from the lens, with a relaxed, sensual, amused expression, her lips parted in a soft smile showing her upper teeth, her cheeks slightly raised, her chin relaxed. Her loose blonde hair is tousled and voluminous, pushed up at the crown by her hand, with soft strands falling on both sides of her face, across her temple and down to her shoulders, and many fine flyaways catching the light. She wears a black knitted cardigan with fine ribbed cuffs and a wide, soft, plush faux-fur collar, open in a deep V neckline on her bare chest. Her breasts are very large, full and rounded, their upper curves rising in the open V and pushed close together by the fitted black knit, a deep soft cleavage running down the center to the bottom edge of the image, a soft bump where the plush edge of the collar presses into them. Her only piece of jewelry is one simple thin gold chain necklace, plain and fine, resting at the base of her neck. Behind her on the left, a plain beige wall with a vertical molded door frame along the left edge, and on the right a very dark brown, almost black, unlit room, all in focus. Warm, direct indoor light comes from the front, bright and golden on her forehead, nose, cheeks, lips and upper chest, with deep defined shadows along the side of her neck, under her jaw and inside her hair, the black cardigan falling into shadow. Rich warm tones and strong natural contrast, the golden light on her face standing out against the black knit and dark background, a slight fine grain, realistic skin, hair and fabric texture.",
       "append_text": "",
       "start_index": 0,
       "max_rows": 1000
@@ -553,9 +501,9 @@
   "69": {
     "inputs": {
       "lora_name": "l4cie_Lora.safetensors",
-      "strength_model": 1.0,
+      "strength_model": 0.8,
       "model": [
-        "9",
+        "77",
         0
       ]
     },
@@ -580,6 +528,315 @@
       "title": "VAE DeGrid (Nyquist Notch)",
       "aux_id": "lunaaispace-eng/ComfyUI-DeGrid",
       "ver": "42ba59d7dec0bdafd80adce8bbe824744c8113de"
+    }
+  },
+  "77": {
+    "inputs": {
+      "lora_name": "snofs_krea_v1_6.safetensors",
+      "strength_model": 0.6,
+      "model": [
+        "9",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "Load LoRA",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.4"
+    }
+  },
+  "363": {
+    "inputs": {
+      "model_name": "bbox/face_yolov9c.pt"
+    },
+    "class_type": "UltralyticsDetectorProvider",
+    "_meta": {
+      "title": "Face detector",
+      "cnr_id": "comfyui_fearnworksnodes",
+      "ver": "0.1.2"
+    }
+  },
+  "364": {
+    "inputs": {
+      "guide_size": 1024.0,
+      "guide_size_for": true,
+      "max_size": 2048.0,
+      "seed": 11,
+      "steps": 3,
+      "cfg": 1.0,
+      "sampler_name": "er_sde",
+      "scheduler": "beta",
+      "denoise": 0.17,
+      "feather": 8,
+      "noise_mask": true,
+      "force_inpaint": true,
+      "bbox_threshold": 0.5,
+      "bbox_dilation": 10,
+      "bbox_crop_factor": 3.0,
+      "sam_detection_hint": "center-1",
+      "sam_dilation": 0,
+      "sam_threshold": 0.93,
+      "sam_bbox_expansion": 0,
+      "sam_mask_hint_threshold": 0.7,
+      "sam_mask_hint_use_negative": "False",
+      "drop_size": 10,
+      "wildcard": "",
+      "cycle": 1,
+      "inpaint_model": false,
+      "noise_mask_feather": 20,
+      "tiled_encode": false,
+      "tiled_decode": false,
+      "image": [
+        "20",
+        0
+      ],
+      "model": [
+        "69",
+        0
+      ],
+      "clip": [
+        "7",
+        0
+      ],
+      "vae": [
+        "8",
+        0
+      ],
+      "positive": [
+        "11",
+        0
+      ],
+      "negative": [
+        "66",
+        0
+      ],
+      "bbox_detector": [
+        "363",
+        0
+      ],
+      "sam_model_opt": [
+        "373",
+        0
+      ]
+    },
+    "class_type": "FaceDetailer",
+    "_meta": {
+      "title": "Face Detailer",
+      "cnr_id": "comfyui_fearnworksnodes",
+      "ver": "0.1.2"
+    }
+  },
+  "367": {
+    "inputs": {
+      "images": [
+        "364",
+        2
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.4"
+    }
+  },
+  "373": {
+    "inputs": {
+      "model_name": "sam_vit_b_01ec64.pth",
+      "device_mode": "AUTO"
+    },
+    "class_type": "SAMLoader",
+    "_meta": {
+      "title": "SAMLoader (Impact)",
+      "cnr_id": "comfyui-impact-pack",
+      "ver": "429d0159ad429e64d2b3916e6e7be9c22d025c3c"
+    }
+  },
+  "375": {
+    "inputs": {
+      "model_name": "bbox/Eyeful_v2-Paired.pt"
+    },
+    "class_type": "UltralyticsDetectorProvider",
+    "_meta": {
+      "title": "Eye detector",
+      "cnr_id": "comfyui_fearnworksnodes",
+      "ver": "0.1.2"
+    }
+  },
+  "376": {
+    "inputs": {
+      "guide_size": 1024.0,
+      "guide_size_for": true,
+      "max_size": 2048.0,
+      "seed": 12,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 0.2,
+      "feather": 8,
+      "noise_mask": true,
+      "force_inpaint": true,
+      "bbox_threshold": 0.26,
+      "bbox_dilation": 10,
+      "bbox_crop_factor": 3.0,
+      "sam_detection_hint": "center-1",
+      "sam_dilation": 0,
+      "sam_threshold": 0.95,
+      "sam_bbox_expansion": 0,
+      "sam_mask_hint_threshold": 0.7,
+      "sam_mask_hint_use_negative": "False",
+      "drop_size": 10,
+      "wildcard": "",
+      "cycle": 1,
+      "inpaint_model": false,
+      "noise_mask_feather": 20,
+      "tiled_encode": false,
+      "tiled_decode": false,
+      "image": [
+        "364",
+        0
+      ],
+      "model": [
+        "386",
+        0
+      ],
+      "clip": [
+        "7",
+        0
+      ],
+      "vae": [
+        "8",
+        0
+      ],
+      "positive": [
+        "381",
+        0
+      ],
+      "negative": [
+        "66",
+        0
+      ],
+      "bbox_detector": [
+        "375",
+        0
+      ],
+      "sam_model_opt": [
+        "383",
+        0
+      ]
+    },
+    "class_type": "FaceDetailer",
+    "_meta": {
+      "title": "Eye Detailer",
+      "cnr_id": "comfyui_fearnworksnodes",
+      "ver": "0.1.2"
+    }
+  },
+  "380": {
+    "inputs": {
+      "images": [
+        "376",
+        2
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.4"
+    }
+  },
+  "381": {
+    "inputs": {
+      "text": "beautiful brown eyes, ",
+      "clip": [
+        "7",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.4"
+    }
+  },
+  "382": {
+    "inputs": {
+      "filename_prefix": "IMG",
+      "format": "png",
+      "camera_make": "Apple",
+      "camera_model": "iPhone 16 Pro Max",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "images": [
+        "376",
+        0
+      ]
+    },
+    "class_type": "SaveImageWithFakeEXIF",
+    "_meta": {
+      "title": "API_SAVE",
+      "aux_id": "Bigornh2o/ComfyUI-FakeEXIF",
+      "ver": "b343f0ac6163265696b93d7efe39c1750087abb2"
+    }
+  },
+  "383": {
+    "inputs": {
+      "model_name": "sam_vit_b_01ec64.pth",
+      "device_mode": "AUTO"
+    },
+    "class_type": "SAMLoader",
+    "_meta": {
+      "title": "SAMLoader (Impact)",
+      "cnr_id": "comfyui-impact-pack",
+      "ver": "429d0159ad429e64d2b3916e6e7be9c22d025c3c"
+    }
+  },
+  "386": {
+    "inputs": {
+      "shift": 3.0,
+      "sampling": "flow",
+      "model": [
+        "46",
+        0
+      ]
+    },
+    "class_type": "ModelSamplingAuraFlow",
+    "_meta": {
+      "title": "ModelSamplingAuraFlow",
+      "cnr_id": "comfy-core",
+      "ver": "0.45.4"
+    }
+  },
+  "387": {
+    "inputs": {
+      "images": [
+        "20",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.49.3"
+    }
+  },
+  "388": {
+    "inputs": {
+      "images": [
+        "364",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Preview Image",
+      "cnr_id": "comfy-core",
+      "ver": "0.49.3"
     }
   }
 }
